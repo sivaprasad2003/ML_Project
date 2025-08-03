@@ -1,0 +1,100 @@
+job_title,description,category,required_skills,expected_salary
+Software Engineer,Design and develop scalable software applications using Python and Django.,IT,"Python, Django, Algorithms",115000
+Data Scientist,Analyze large datasets to build predictive models using machine learning techniques.,IT,"Machine Learning, Python, Statistics",120000
+Web Developer,Create responsive websites using HTML,IT,"HTML, CSS, JavaScript Frameworks",85000
+Data Analyst,Extract insights from data using SQL and visualization tools like Tableau.,IT,"SQL, Tableau, Data Analysis",95000
+Marketing Specialist,Execute digital marketing campaigns to enhance brand visibility.,Marketing,"SEO, Content Creation, Social Media",75000
+Graphic Designer,Design visual content for digital and print media using Adobe Creative Suite.,Marketing,"Adobe Photoshop, Illustrator, Creativity",68000
+Nurse,Provide patient care and administer medications in a clinical setting.,Healthcare,"Patient Care, Medical Knowledge, First Aid",58000
+Financial Analyst,Perform financial modeling and forecasting using Excel and Tally ERP.,Finance,"Excel, Financial Modeling, Tally",97000
+Business Analyst,Gather requirements and analyze business processes to support decision-making.,Finance,"Data Analysis, Requirement Gathering, Stakeholder Management",99000
+Recruiter,Source and interview candidates  managing hiring pipelines efficiently.,HR,"Communication, Sourcing, Interviewing",72000
+HR Manager,Oversee recruitment and employee relations  handling payroll and compliance.,HR,"Recruitment, Employee Relations, Payroll",92000
+Software Engineer,Develop robust applications with Java and cloud technologies.,IT,"Java, Cloud Computing, Algorithms",112000
+Data Scientist,Build machine learning models to derive insights from complex datasets.,IT,"Python, Statistics, Machine Learning",118000
+Web Developer,Design and maintain websites using modern web frameworks and APIs.,IT,"JavaScript, HTML, CSS",87000
+Data Analyst,Analyze data trends and create dashboards using Python and Power BI.,IT,"Python, Power BI, Data Analysis",93000
+Marketing Specialist,Manage social media campaigns and optimize content strategies.,Marketing,"Content Creation, Social Media, SEO",77000
+Graphic Designer,Create branding visuals for marketing using Adobe tools.,Marketing,"Illustrator, Creativity, Adobe Photoshop",70000
+Nurse,Assist in medical procedures and provide patient care in hospitals.,Healthcare,"Medical Knowledge, Patient Care, First Aid",59000
+Financial Analyst,Support budgeting and financial analysis with Tally and Excel.,Finance,"Tally, Excel, Budgeting",95000
+Business Analyst,Facilitate data-driven decisions by analyzing business requirements.,Finance,"Stakeholder Management, Data Analysis, Requirement Gathering",100000
+Recruiter,Manage candidate pipelines and conduct interviews for talent acquisition.,HR,"Sourcing, Interviewing, Communication",73000
+HR Manager,Lead HR operations  including payroll and employee engagement.,HR,"Payroll, Recruitment, Employee Relations",90000
+Software Engineer,Build scalable software solutions using Java and microservices.,IT,"Java, Algorithms, Microservices",110000
+Data Scientist,Develop predictive analytics models using Python and R.,IT,"Machine Learning, Python, R",122000
+Web Developer,Create user-friendly websites with React and modern web technologies.,IT,"React, JavaScript, HTML",86000
+Data Analyst,Generate insights from data using SQL and data visualization tools.,IT,"SQL, Data Visualization, Data Analysis",94000
+Marketing Specialist,Develop content strategies for digital marketing campaigns.,Marketing,"SEO, Social Media, Content Creation",76000
+Graphic Designer,Produce creative visuals for branding and marketing materials.,Marketing,"Creativity, Adobe Photoshop, Illustrator",69000
+Nurse,Coordinate patient care and administer treatments in a clinic.,Healthcare,"Patient Care, First Aid, Medical Knowledge",57000
+Financial Analyst,Analyze financial data and prepare reports using Tally ERP.,Finance,"Financial Modeling, Tally, Excel",96000
+Business Analyst,Support business decisions with data analysis and requirement gathering.,Finance,"Data Analysis, Stakeholder Management, Requirement Gathering",98000
+Recruiter,Source talent and manage hiring processes for various roles.,HR,"Communication, Interviewing, Sourcing",71000
+HR Manager,Oversee HR functions  including compliance and employee relations.,HR,"Employee Relations, Payroll, Recruitment",91000
+Software Engineer,Develop applications with Python and cloud-based architectures.,IT,"Python, Cloud Computing, Algorithms",113000
+Data Scientist,Apply statistical methods to extract insights from data.,IT,"Statistics, Machine Learning, Python",119000
+Web Developer,Build responsive web applications using JavaScript frameworks.,IT,"JavaScript, CSS, HTML",88000
+Data Analyst,Create data reports and dashboards using Tableau and SQL.,IT,"Tableau, SQL, Data Analysis",92000
+Marketing Specialist,Optimize digital presence through SEO and content strategies.,Marketing,"Social Media, SEO, Content Creation",78000
+Graphic Designer,Design graphics for digital campaigns and print media.,Marketing,"Adobe Photoshop, Creativity, Illustrator",71000
+Nurse,Provide medical care and support in a hospital environment.,Healthcare,"Medical Knowledge, Patient Care, First Aid",60000
+Financial Analyst,Conduct financial analysis using Excel and Tally software.,Finance,"Excel, Tally, Financial Modeling",98000
+Business Analyst,Analyze business needs and support strategic decision-making.,Finance,"Requirement Gathering, Data Analysis, Stakeholder Management",101000
+Recruiter,Manage recruitment pipelines and candidate sourcing.,HR,"Sourcing, Communication, Interviewing",74000
+HR Manager,Lead employee relations and payroll operations.,HR,"Recruitment, Payroll, Employee Relations",93000
+Software Engineer,Engineer software solutions with Java and database integration.,IT,"Java, Algorithms, SQL",111000
+Data Scientist,Develop data models using machine learning and Python.,IT,"Python, Machine Learning, Statistics",121000
+Web Developer,Design web interfaces with modern JavaScript frameworks.,IT,"HTML, JavaScript, CSS",85000
+Data Analyst,Analyze datasets and create visualizations with Power BI.,IT,"Power BI, Data Analysis, SQL",94000
+Marketing Specialist,Execute marketing strategies for brand promotion.,Marketing,"Content Creation, SEO, Social Media",74000
+Graphic Designer,Create visual assets for marketing using Adobe tools.,Marketing,"Illustrator, Adobe Photoshop, Creativity",67000
+Nurse,Administer patient care and assist in medical procedures.,Healthcare,"Patient Care, Medical Knowledge, First Aid",58000
+Financial Analyst,Prepare financial reports and forecasts with Tally.,Finance,"Tally, Budgeting, Excel",95000
+Business Analyst,Gather business requirements and analyze data trends.,Finance,"Data Analysis, Requirement Gathering, Stakeholder Management",99000
+Recruiter,Source and screen candidates for various job roles.,HR,"Interviewing, Sourcing, Communication",72000
+HR Manager,Manage HR operations  including recruitment and payroll.,HR,"Payroll, Employee Relations, Recruitment",92000
+Software Engineer,Develop enterprise applications using Java and Spring.,IT,"Java, Spring, Algorithms",114000
+Data Scientist,Build predictive models with Python and statistical tools.,IT,"Machine Learning, Python, Statistics",120000
+Web Developer,Create dynamic websites using HTML and JavaScript.,IT,"CSS, HTML, JavaScript",87000
+Data Analyst,Extract insights using SQL and data visualization platforms.,IT,"SQL, Data Visualization, Tableau",93000
+Marketing Specialist,Develop and manage digital marketing campaigns.,Marketing,"SEO, Content Creation, Social Media",76000
+Graphic Designer,Design creative visuals for branding and promotions.,Marketing,"Creativity, Illustrator, Adobe Photoshop",70000
+Nurse,Provide patient care in a clinical or hospital setting.,Healthcare,"First Aid, Medical Knowledge, Patient Care",59000
+Financial Analyst,Support budgeting and analysis with Excel and Tally ERP.,Finance,"Excel, Financial Modeling, Tally",97000
+Business Analyst,Analyze business processes and support data-driven decisions.,Finance,"Stakeholder Management, Data Analysis, Requirement Gathering",100000
+Recruiter,Manage hiring processes and candidate databases.,HR,"Communication, Sourcing, Interviewing",73000
+HR Manager,Oversee HR functions including employee engagement.,HR,"Recruitment, Employee Relations, Payroll",91000
+Software Engineer,Build scalable software with Python and microservices.,IT,"Python, Algorithms, Microservices",112000
+Data Scientist,Analyze data and build models using Python and R.,IT,"Python, R, Machine Learning",119000
+Web Developer,Develop responsive websites with modern web technologies.,IT,"JavaScript, HTML, CSS",86000
+Data Analyst,Create data visualizations and reports using Tableau.,IT,"Tableau, SQL, Data Analysis",95000
+Marketing Specialist,Optimize marketing campaigns for digital platforms.,Marketing,"Social Media, SEO, Content Creation",77000
+Graphic Designer,Produce visuals for digital and print media campaigns.,Marketing,"Adobe Photoshop, Creativity, Illustrator",69000
+Nurse,Support medical staff with patient care and treatments.,Healthcare,"Patient Care, First Aid, Medical Knowledge",58000
+Financial Analyst,Perform financial analysis and reporting with Tally.,Finance,"Tally, Excel, Budgeting",96000
+Business Analyst,Support business decisions with requirement analysis.,Finance,"Data Analysis, Stakeholder Management, Requirement Gathering",98000
+Recruiter,Source candidates and manage recruitment pipelines.,HR,"Sourcing, Interviewing, Communication",71000
+HR Manager,Lead HR operations including payroll and compliance.,HR,"Employee Relations, Payroll, Recruitment",90000
+Software Engineer,Develop applications with Java and cloud platforms.,IT,"Java, Cloud Computing, Algorithms",113000
+Data Scientist,Apply machine learning to analyze complex datasets.,IT,"Machine Learning, Statistics, Python",121000
+Web Developer,Build user-friendly websites using JavaScript frameworks.,IT,"CSS, JavaScript, HTML",88000
+Data Analyst,Generate insights with SQL and Power BI visualizations.,IT,"SQL, Power BI, Data Analysis",94000
+Marketing Specialist,Execute SEO-driven marketing campaigns.,Marketing,"SEO, Content Creation, Social Media",75000
+Graphic Designer,Create visual content for branding and digital media.,Marketing,"Illustrator, Adobe Photoshop, Creativity",71000
+Nurse,Provide patient care and assist in medical procedures.,Healthcare,"Medical Knowledge, Patient Care, First Aid",57000
+Financial Analyst,Analyze financial data with Excel and Tally ERP.,Finance,"Excel, Tally, Financial Modeling",98000
+Business Analyst,Analyze business needs and gather requirements.,Finance,"Requirement Gathering, Data Analysis, Stakeholder Management",101000
+Recruiter,Manage talent acquisition and candidate screening.,HR,"Communication, Interviewing, Sourcing",74000
+HR Manager,Oversee recruitment and employee relations programs.,HR,"Payroll, Recruitment, Employee Relations",93000
+Software Engineer,Design software solutions with Java and databases.,IT,"Java, SQL, Algorithms",110000
+Data Scientist,Build predictive models using Python and statistics.,IT,"Python, Machine Learning, Statistics",120000
+Web Developer,Create responsive web applications with modern tools.,IT,"HTML, CSS, JavaScript",85000
+Data Analyst,Analyze data and create dashboards with Tableau.,IT,"Tableau, SQL, Data Analysis",93000
+Marketing Specialist,Develop content and SEO strategies for marketing.,Marketing,"Content Creation, SEO, Social Media",76000
+Graphic Designer,Design visuals for marketing and branding campaigns.,Marketing,"Creativity, Illustrator, Adobe Photoshop",70000
+Nurse,Administer treatments and provide patient care.,Healthcare,"Patient Care, Medical Knowledge, First Aid",59000
+Financial Analyst,Prepare financial reports using Tally and Excel.,Finance,"Tally, Budgeting, Excel",95000
+Business Analyst,Support strategic decisions with data analysis.,Finance,"Data Analysis, Requirement Gathering, Stakeholder Management",99000
+Recruiter,Source and interview candidates for hiring needs.,HR,"Sourcing, Communication, Interviewing",72000
+HR Manager,Manage HR operations including recruitment and payroll.,HR,"Recruitment, Employee Relations, Payroll",92000
